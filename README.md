@@ -1,1 +1,15 @@
 # TLinkCheck
+
+Check links with VirusTotal from your Windows desktop.
+
+**[Download TLinkCheck 1.6.2 for Windows x64](https://github.com/T3GB/TLinkCheck/releases/download/v1.6.2/TLinkCheck-Setup.exe)**
+
+## Getting started
+
+1. Run **TLinkCheck-Setup.exe**.
+2. Open TLinkCheck and configure your VirusTotal API key in Settings.
+3. Paste a URL and review the results before opening the link.
+
+Only submit links you can share with VirusTotal. Avoid URLs containing private tokens or sign-in details.
+
+[Release history](https://github.com/T3GB/TLinkCheck/releases)
